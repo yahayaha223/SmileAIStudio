@@ -22,6 +22,7 @@ var API_PERMISSIONS = {
   "api-command-history:GET": { roles: ["staff", "admin", "owner"], stepUp: false },
   "api-meeting-logs:GET": { roles: ["staff", "admin", "owner"], stepUp: false },
   "api-project-status:GET": { roles: ["staff", "admin", "owner"], stepUp: false },
+  "api-owner-progress:GET": { roles: ["owner"], stepUp: false },
   "api-line-status:GET": { roles: ["staff", "admin", "owner"], stepUp: false },
 
   "line-send-test:POST": { roles: ["admin", "owner"], stepUp: false },

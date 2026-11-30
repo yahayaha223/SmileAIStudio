@@ -37,6 +37,12 @@
 
 # Pretty auth API paths → function router
 [[redirects]]
+  from = "/api/owner-progress"
+  to = "/.netlify/functions/api-owner-progress"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/api/auth/*"
   to = "/.netlify/functions/api-auth/:splat"
   status = 200

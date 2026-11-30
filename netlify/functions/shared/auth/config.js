@@ -96,7 +96,8 @@ function isAlwaysEnforcedPermission(permissionKey) {
     key === "api-diary-publish:POST" ||
     key === "api-diary-delete:POST" ||
     key === "api-site-publish:POST" ||
-    key === "api-site-ftp-probe:POST";
+    key === "api-site-ftp-probe:POST" ||
+    key === "api-owner-progress:GET";
 }
 
 /**

@@ -14110,7 +14110,12 @@
   onClick("btn-home-ask-ai", function () { openAiJobModal(); });
   onClick("btn-more-ask-ai", function () { openAiJobModal(); });
   onClick("btn-home-see-progress", function () {
-    openAiJobModal();
+    if (window.SmileOwnerProgress && typeof HTMLDialogElement !== "undefined" &&
+        typeof HTMLDialogElement.prototype.showModal === "function") {
+      window.SmileOwnerProgress.open(openAiJobModal);
+    } else {
+      openAiJobModal();
+    }
   });
   onClick("btn-manage-projects-more", function () {
     showAppView("projects");
