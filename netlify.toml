@@ -35,6 +35,12 @@
 # [functions."line-send-evening"]
 #   schedule = "0 10 * * *"
 
+[[redirects]]
+  from = "/api/stock-study"
+  to = "/.netlify/functions/api-owner-stock"
+  status = 200
+  force = true
+
 # Pretty auth API paths → function router
 [[redirects]]
   from = "/api/owner-progress"

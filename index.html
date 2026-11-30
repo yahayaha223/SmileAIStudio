@@ -9,6 +9,7 @@
   <title>Smile AI Studio</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="js/smile-owner-progress.css">
+  <link rel="stylesheet" href="js/smile-owner-stock.css">
 <link rel="stylesheet" href="assets/studio-night.css">
 </head>
 <body>
@@ -63,6 +64,7 @@
             <span class="home-action__title">進行中を見る</span>
             <span class="home-action__hint">依頼と開発の様子</span>
           </button>
+        <button type="button" class="home-action home-action--progress" id="btn-home-stock-study"><span class="home-action__icon" aria-hidden="true">↗</span><span class="home-action__title">株の学習記録</span><span class="home-action__hint">10万円・100万円の仮想口座</span></button>
         </nav>
 
         <!-- 旧ホーム要素は残すが通常は隠す（削除しない） -->
@@ -2069,6 +2071,21 @@
   <script src="js/creative-interview-engine.js"></script>
   <script src="js/smile-diary-draft.js"></script>
   <script src="js/smile-owner-progress.js"></script>
+  <script defer src="js/smile-owner-stock-chart.js"></script>
+  <script defer src="js/smile-owner-stock.js"></script>
   <script src="script.js"></script>
+<template id="stock-study-template"><section id="stock-study" class="panel" aria-labelledby="stock-title">
+<div class="section-head"><h2 id="stock-title">株の学習・仮想取引</h2><span>実際の売買なし</span></div>
+<p id="stock-status" role="status">確認中</p>
+<h3>100万円口座</h3>
+<p>記録全体の勝率：<strong id="stock-hit">未取得</strong> ／ 累計損益：<strong id="stock-profit">未取得</strong></p>
+<figure><figcaption>日ごとの勝率（%）</figcaption><svg id="stock-hitrate-chart" viewBox="0 0 360 148" role="img" aria-label="100万円口座の日ごとの勝率"></svg></figure>
+<figure><figcaption>累計損益（円）</figcaption><svg id="stock-profit-chart" viewBox="0 0 360 148" role="img" aria-label="100万円口座の累計損益"></svg></figure>
+<ul id="stock-rows" class="compact-list"></ul>
+<h3>10万円口座</h3>
+<p id="stock-small-status">未取得</p><p id="stock-small-rules" class="muted"></p><ul id="stock-small-rows" class="compact-list"></ul>
+<figure><figcaption>収益率の比較（%）：11/30の各開始残高を基準</figcaption><svg id="stock-comparison-chart" viewBox="0 0 360 148" role="img" aria-label="11月30日の各開始残高を100とした2口座の収益率"></svg></figure>
+<p class="muted">結果が未取得の日は、0円として表示しません。</p>
+</section></template>
 </body>
 </html>
